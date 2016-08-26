@@ -30,6 +30,9 @@ The aim of this section is to read a raw input video or image and cluster out al
 
 The module supports both image and video processing.The path for the input file can be given in calling the module at the end of the file fcn.py.
 
+    processImage("<file_name>")
+    processVideo("<file_name>")
+
 Some weight files need to be downloaded from https://drive.google.com/drive/folders/0Bzb-U-Y7f243eWdyN0VhNC1TSDA?usp=sharing. Download the files in the fcn folder and place them in the weights folder in this directory.
 
 To run the code just do:
