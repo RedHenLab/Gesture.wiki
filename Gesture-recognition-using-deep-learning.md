@@ -40,7 +40,7 @@ The module for image processing will show the output at the end of execution. Fo
 
 ### gesture-reco
 
-The aim of this section is to do gesture recognition for a sequence of frames. The module has been developed to take sequences from Cohn-Kanade dataset. The architecture chosen is the multi velocity network given in https://arxiv.org/pdf/1603.06829v1.pdf. The main files in the folder are:
+The aim of this section is to do gesture recognition for a sequence of frames. The module has been developed to take sequences from Cohn-Kanade dataset(http://www.pitt.edu/~emotion/ck-spread.htm). The architecture chosen is the multi velocity network given in https://arxiv.org/pdf/1603.06829v1.pdf. The main files in the folder are:
 
 * The file layers.py contains the implementation required for the full structure of the network.
 
@@ -76,7 +76,10 @@ The code requires following dependencies for testing:
 
 * Python
 * Theano 
+* numpy
 * Cuda for GPU
+* Python Image Library
+* OpenCV
 
 #### Python
 
@@ -96,6 +99,18 @@ To install on linux system, just do:
 
 This should let theano find cuDNN to speed up the networks.
 
+
+#### PIL
+
+To install ,run:
+
+    pip install Pillow
+
+#### OpenCV
+
+To install, run:
+
+    sudo apt-get install opencv
 
 ## Running on Cluster
 
