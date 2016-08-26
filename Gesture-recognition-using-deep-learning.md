@@ -59,7 +59,9 @@ The aim of this section is to do gesture recognition for a sequence of frames. T
 
 #### To run the code:
 
-To run the network, it is required to have pickle and Theano installed. For the code to be GPU compatible, it is required that the floatX flag be set to float32. To run the code for testing mode, set testing=True in the main. For training, set it to false
+To run the network, it is required to have pickle and Theano installed. For the code to be GPU compatible, it is required that the floatX flag be set to float32. To run the code for testing mode, set testing=True in the main. For training, set it to false. When training, the code will save the learned weights as a pickle file, the path to which can be changed as:
+
+    net.saveModel("<pickle_file>")
 
 To run the code just do:
 
